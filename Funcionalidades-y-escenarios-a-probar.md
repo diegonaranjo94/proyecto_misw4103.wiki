@@ -13,10 +13,10 @@
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
-- **Y** actualizo el título a un valor generado automáticamente (`$name1`)
+- **Y** actualizo el título a un valor nuevo
 - **Y** hago clic en el botón de actualización
 - **Entonces** debería ver un mensaje de confirmación
-- **Y** el título de la publicación debería ser el valor generado automáticamente (`$$name1`)
+- **Y** el título de la publicación debería ser el valor nuevo
 
 ### Descripción
 Este escenario prueba la capacidad de editar una publicación existente en Ghost cambiando solo el título. Verifica que el título actualizado, generado automáticamente, se refleje en la publicación después de la edición.
@@ -28,10 +28,10 @@ Este escenario prueba la capacidad de editar una publicación existente en Ghost
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
-- **Y** actualizo el contenido a un valor generado automáticamente (`$name2`)
+- **Y** actualizo el contenido a un valor nuevo
 - **Y** hago clic en el botón de actualización
 - **Entonces** debería ver un mensaje de confirmación
-- **Y** el contenido de la publicación debería ser el valor generado automáticamente (`$$name2`)
+- **Y** el contenido de la publicación debería ser el valor nuevo
 
 ### Descripción
 Este escenario verifica la funcionalidad de editar una publicación cambiando solo el contenido. Asegura que el contenido actualizado, generado automáticamente, se guarde y muestre correctamente.
@@ -43,12 +43,12 @@ Este escenario verifica la funcionalidad de editar una publicación cambiando so
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
-- **Y** actualizo el título a un valor generado automáticamente (`$name3`)
-- **Y** actualizo el contenido a un valor generado automáticamente (`$name4`)
+- **Y** actualizo el título a un valor nuevo
+- **Y** actualizo el contenido a un valor nuevo
 - **Y** hago clic en el botón de actualización
 - **Entonces** debería ver un mensaje de confirmación
-- **Y** el título de la publicación debería ser el valor generado automáticamente (`$$name3`)
-- **Y** el contenido de la publicación debería ser el valor generado automáticamente (`$$name4`)
+- **Y** el título de la publicación debería ser el valor nuevo
+- **Y** el contenido de la publicación debería ser el valor nuevo
 
 ### Descripción
 Este escenario prueba la capacidad de editar simultáneamente el título y el contenido de una publicación. Asegura que tanto el título como el contenido actualizados, generados automáticamente, se reflejen según lo esperado.
@@ -75,8 +75,8 @@ Este escenario verifica que la interfaz de edición se comporte correctamente cu
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
-- **Y** actualizo el título a un valor generado automáticamente (`$name5`)
-- **Y** actualizo el contenido a un valor generado automáticamente (`$name6`)
+- **Y** actualizo el título a un valor nuevo
+- **Y** actualizo el contenido a un valor nuevo
 - **Y** hago clic en el botón de abandonar
 - **Entonces** el título de la publicación debería permanecer igual al valor original
 - **Y** el contenido de la publicación debería permanecer igual al valor original

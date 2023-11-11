@@ -1,8 +1,8 @@
 | Funcionalidades |
 |-----------------|
-|                 |
+| Hacer Login     |
 | Editar Post     |
-|                 |
+| Eliminar Post   |
 |                 |
 |                 |
 

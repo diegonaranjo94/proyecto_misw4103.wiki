@@ -33,7 +33,7 @@ Este escenario prueba la capacidad de ghost de identificar los usuarios validos 
 
 ---
 
-## Excenario: Hacer Login con conntraseña incorrectas
+## Excenario: Hacer Login con contraseña incorrectas
 - **Dado** que ingreso a la pagina de login del portal de admin de Ghost
 - **Y** ingreso un email valido
 - **Y** ingreso una contraseña incorrecta
@@ -43,6 +43,19 @@ Este escenario prueba la capacidad de ghost de identificar los usuarios validos 
 
 ### Descripción
 Este escenario prueba la capacidad de ghost de identificar los usuarios validos y no permitir el ingreso al portal de administracion si se da una contraseña incorrecta
+
+---
+
+## Excenario: Intentar hacer login con usuarios y contraseñas incorrectas
+- **Dado** que ingreso a la pagina de login del portal de admin de Ghost
+- **Y** ingreso un email no valido
+- **Y** ingreso una contraseña incorrecta
+- **Y** hago clic en el botón de login
+- **Entonces** debería ingresar al dashboard de adminde Ghost
+- **Y** el URL no debe cambiar
+
+### Descripción
+Este escenario prueba la capacidad de ghost de identificar los usuarios no validos y contraseñas no validas y no permitir el acceso a un usuario
 
 ---
 

@@ -18,7 +18,7 @@
 - **Y** el título de la publicación debería ser el valor nuevo
 
 ### Descripción
-Este escenario prueba la capacidad de editar una publicación existente en Ghost cambiando solo el título. Verifica que el título actualizado, generado automáticamente, se refleje en la publicación después de la edición.
+Este escenario prueba la capacidad de editar una publicación existente en Ghost cambiando solo el título. Verifica que el título actualizado, se refleje en la publicación después de la edición.
 
 ---
 
@@ -32,7 +32,7 @@ Este escenario prueba la capacidad de editar una publicación existente en Ghost
 - **Y** el contenido de la publicación debería ser el valor nuevo
 
 ### Descripción
-Este escenario verifica la funcionalidad de editar una publicación cambiando solo el contenido. Asegura que el contenido actualizado, generado automáticamente, se guarde y muestre correctamente.
+Este escenario verifica la funcionalidad de editar una publicación cambiando solo el contenido. Asegura que el contenido actualizado, se guarde y muestre correctamente.
 
 ---
 
@@ -48,7 +48,7 @@ Este escenario verifica la funcionalidad de editar una publicación cambiando so
 - **Y** el contenido de la publicación debería ser el valor nuevo
 
 ### Descripción
-Este escenario prueba la capacidad de editar simultáneamente el título y el contenido de una publicación. Asegura que tanto el título como el contenido actualizados, generados automáticamente, se reflejen según lo esperado.
+Este escenario prueba la capacidad de editar simultáneamente el título y el contenido de una publicación. Asegura que tanto el título como el contenido actualizados, se reflejen según lo esperado.
 
 ---
 

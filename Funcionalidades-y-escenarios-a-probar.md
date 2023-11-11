@@ -7,7 +7,7 @@
 |                 |
 
 ---
-## Excenario: Hacer Login con credenciales correctas
+## Escenario: Hacer Login con credenciales correctas
 - **Dado** que ingreso a la pagina de login del portal de admin de Ghost
 - **Y** ingreso un email valido
 - **Y** ingreso una contraseña valida
@@ -20,7 +20,7 @@ Este escenario prueba la capacidad de Ghost de no permitir el acceso al portal d
 
 ---
 
-## Excenario: Hacer Login con usuario incorrecto
+## Escenario: Hacer Login con usuario incorrecto
 - **Dado** que ingreso a la pagina de login del portal de admin de Ghost
 - **Y** ingreso un email no registrado
 - **Y** ingreso una contraseña valida
@@ -33,7 +33,7 @@ Este escenario prueba la capacidad de ghost de identificar los usuarios validos 
 
 ---
 
-## Excenario: Hacer Login con contraseña incorrectas
+## Escenario: Hacer Login con contraseña incorrectas
 - **Dado** que ingreso a la pagina de login del portal de admin de Ghost
 - **Y** ingreso un email valido
 - **Y** ingreso una contraseña incorrecta
@@ -46,7 +46,7 @@ Este escenario prueba la capacidad de ghost de identificar los usuarios validos 
 
 ---
 
-## Excenario: Intentar hacer login con usuarios y contraseñas incorrectas
+## Escenario: Intentar hacer login con usuarios y contraseñas incorrectas
 - **Dado** que ingreso a la pagina de login del portal de admin de Ghost
 - **Y** ingreso un email no valido
 - **Y** ingreso una contraseña incorrecta

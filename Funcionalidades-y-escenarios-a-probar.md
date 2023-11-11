@@ -9,7 +9,6 @@
 ---
 
 ## Escenario: Editar una publicación existente solo con el título cambiado
-### Funcionalidad: Editar Post
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
@@ -24,7 +23,6 @@ Este escenario prueba la capacidad de editar una publicación existente en Ghost
 ---
 
 ## Escenario: Editar una publicación con solo el contenido cambiado
-### Funcionalidad: Editar Post
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
@@ -39,7 +37,6 @@ Este escenario verifica la funcionalidad de editar una publicación cambiando so
 ---
 
 ## Escenario: Editar una publicación con título y contenido cambiados
-### Funcionalidad: Editar Post
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
@@ -56,7 +53,6 @@ Este escenario prueba la capacidad de editar simultáneamente el título y el co
 ---
 
 ## Escenario: Editar una publicación manteniendo el título y el contenido originales sin cambios
-### Funcionalidad: Editar Post
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación
@@ -71,7 +67,6 @@ Este escenario verifica que la interfaz de edición se comporte correctamente cu
 ---
 
 ## Escenario: Editar una publicación y luego revertir los cambios
-### Funcionalidad: Editar Post
 - **Dado** que ingreso a Ghost
 - **Y** hay una publicación existente que está publicada
 - **Cuando** navego a la página de edición de la publicación

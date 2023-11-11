@@ -7,6 +7,44 @@
 |                 |
 
 ---
+## Excenario: Hacer Login con credenciales correctas
+- **Dado** que ingreso a la pagina de login del portal de admin de Ghost
+- **Y** ingreso un email valido
+- **Y** ingreso una contraseña valida
+- **Y** hago clic en el botón de login
+- **Entonces** debería ingresar al dashboard de adminde Ghost
+- **Y** el URL debe coincidir con el dashboard de un usuario valido
+
+### Descripción
+Este escenario prueba la capacidad de Ghost de no permitir el acceso al portal de administrador con un usuario invalidoo
+
+---
+
+## Excenario: Hacer Login con usuario incorrecto
+- **Dado** que ingreso a la pagina de login del portal de admin de Ghost
+- **Y** ingreso un email no registrado
+- **Y** ingreso una contraseña valida
+- **Y** hago clic en el botón de login
+- **Entonces** debería ingresar al dashboard de adminde Ghost
+- **Y** el URL no debe cambiar
+
+### Descripción
+Este escenario prueba la capacidad de ghost de identificar los usuarios validos y no permitir el ingreso 
+
+---
+
+## Excenario: Hacer Login con conntraseña incorrectas
+- **Dado** que ingreso a la pagina de login del portal de admin de Ghost
+- **Y** ingreso un email valido
+- **Y** ingreso una contraseña incorrecta
+- **Y** hago clic en el botón de login
+- **Entonces** debería ingresar al dashboard de adminde Ghost
+- **Y** el URL no debe cambiar
+
+### Descripción
+Este escenario prueba la capacidad de ghost de identificar los usuarios validos y no permitir el ingreso al portal de administracion si se da una contraseña incorrecta
+
+---
 
 ## Escenario: Editar una publicación existente solo con el título cambiado
 - **Dado** que ingreso a Ghost

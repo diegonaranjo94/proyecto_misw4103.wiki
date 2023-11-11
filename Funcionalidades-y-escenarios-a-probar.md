@@ -1,10 +1,10 @@
-| Funcionalidad |
-|---------------|
-|               |
-| Editar Post   |
-|               |
-|               |
-|               |
+| Funcionalidades |
+|-----------------|
+|                 |
+| Editar Post     |
+|                 |
+|                 |
+|                 |
 
 ---
 

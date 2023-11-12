@@ -20,6 +20,8 @@
 
 5. *Menos comunidad activa:* En comparación con algunos otros marcos de prueba E2E, la comunidad de usuarios de Kraken puede ser más pequeña, lo que puede traducirse en menos recursos y menos soluciones disponibles en línea.
 
+6. *Entorno de ejecución especifico:* Por el momento la version de node recomendada para ejecutar kraken es la 16.14.2, esto puede ser un desafio para algunos desarrolladores pues puede implicar utilizar más de una version de node en paralelo opara ejecutar aplicaciones y ejecutar laas pruebas.
+
 # Cypress
 
 ### Pros

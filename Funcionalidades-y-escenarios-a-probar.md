@@ -129,3 +129,34 @@ Este escenario verifica que la interfaz de edición se comporte correctamente cu
 
 ### Descripción
 Este escenario prueba la capacidad de revertir los cambios realizados durante el proceso de edición. Asegura que si el usuario decide abandonar sin guardar, se conserven tanto el título como el contenido originales.
+
+---
+
+## Escenario: Eliminar un Post
+- **Dado** que hago login en ghost
+- **Y** navego hasta el primer post existente
+- **Y** ingreso a este post
+- **Y** abro la ventana de configuracion
+- **Y** doy click en boton "delete post"
+- **Entonces** se agre un pop up de confirmaciòn
+- **Y** doy click en boton "delete"
+- **Entonces** vuelvo a la pagina del listado de posts
+
+### Descripción
+Este escenario prueba la capacidad de Ghost de eliminar un post
+
+---
+
+## Escenario: Cancelar la eliminaciòn de un post
+- **Dado** que hago login en ghost
+- **Y** navego hasta el primer post existente
+- **Y** ingreso a este post
+- **Y** abro la ventana de configuracion
+- **Y** doy click en boton "delete post"
+- **Entonces** se agre un pop up de confirmaciòn
+- **Y** doy click en boton "cancelar"
+- **Entonces** vuelvo al post al que ingrese originalmente
+
+### Descripción
+Este escenario prueba la capacidad de Ghost de retroalimentar al usuario para confirmar la eliminaciòn de un post y poder cancelar este proceso.
+

@@ -158,3 +158,83 @@ Este escenario prueba la capacidad de Ghost de eliminar un post
 ### Descripción
 Este escenario prueba la capacidad de Ghost de retroalimentar al usuario para confirmar la eliminaciòn de un post y poder cancelar este proceso.
 
+---
+
+## Escenario: Intentar a crear un post sin título ni cuerpo
+- **Dado** que hago login en ghost
+- **Y** hago click en nuevo post
+- **Y** hago click título del post
+- **Y** hago click en el cuerpo del post
+- **Entonces** verifico que el botón de publicar post no se pueda utilizar
+
+### Descripción
+Este escenario sirve para validar si es permitido crear un post sin título ni cuerpo.
+
+---
+
+## Escenario: Intentar a crear un post con un botón de redirección
+- **Dado** que hago login en ghost
+- **Y** hago click en nuevo post
+- **Y** hago click título del post
+- **Y** hago escribo el título del post
+- **Y** hago click en el cuerpo del post
+- **Y** hago click en el botón de más
+- **Y** hago click en la opción de botón
+- **Y** lleno los campos requeridos de botón
+- **Y** hago click en publicar post
+- **Entonces** verifico que el post creado tenga el botón de redirección
+
+### Descripción
+Este escenario sirve para validar si es permitido crear un post con un botón de redirección.
+
+---
+
+## Escenario: Intentar a crear un post con contenido HMTL
+- **Dado** que hago login en ghost
+- **Y** hago click en nuevo post
+- **Y** hago click título del post
+- **Y** hago escribo el título del post
+- **Y** hago click en el cuerpo del post
+- **Y** hago click en el botón de más
+- **Y** hago click en la opción de HTML
+- **Y** lleno los campos requeridos de HTML
+- **Y** hago click en publicar post
+- **Entonces** verifico que el post creado tenga el contenido HTML
+
+### Descripción
+Este escenario sirve para validar si es permitido crear un post con contenido HTML
+
+---
+
+## Escenario: Intentar a crear un post con contenido Markdown
+- **Dado** que hago login en ghost
+- **Y** hago click en nuevo post
+- **Y** hago click título del post
+- **Y** hago escribo el título del post
+- **Y** hago click en el cuerpo del post
+- **Y** hago click en el botón de más
+- **Y** hago click en la opción de Markdown
+- **Y** lleno los campos requeridos de Markdown
+- **Y** hago click en publicar post
+- **Entonces** verifico que el post creado tenga el contenido Markdown
+
+### Descripción
+Este escenario sirve para validar si es permitido crear un post con contenido Markdown.
+
+---
+
+## Escenario: Intentar a crear un post con contenido HTML usando el shortcut "/"
+- **Dado** que hago login en ghost
+- **Y** hago click en nuevo post
+- **Y** hago click título del post
+- **Y** hago escribo el título del post
+- **Y** hago click en el cuerpo del post
+- **Y** hago escribo "/"
+- **Y** hago click en la opción de HTML
+- **Y** lleno los campos requeridos de HTML
+- **Y** hago click en publicar post
+- **Entonces** verifico que el post creado tenga el contenido HTML.
+
+### Descripción
+Este escenario sirve para validar si es permitido crear un post con contenido HTML usando el shortcut "/" el cual es transversal a todas las funcionalidades de post.
+

@@ -3,6 +3,7 @@
 | Hacer Login     |
 | Editar Post     |
 | Eliminar Post   |
+| Crear Post   |
 
 ---
 ## Escenario: Hacer Login con credenciales correctas

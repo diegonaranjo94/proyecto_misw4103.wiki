@@ -25,7 +25,7 @@
 
 ## Pros:
 
-* Fácil implementación, posee un CLI que realiza toda la configuración necesaria. 
+* Fácil implementación, posee un CLI que realiza toda la configuración necesaria del entorno. 
 
 * Genera automaticamente un reporte visual e interactivo.
 
@@ -35,7 +35,8 @@
 
 ## Contras:
 
-* Para realizar comparaciones se debe estar modificando constantemente el JSON de configuración, situación impráctica si es se requieren automatizar las pruebas.
+* Para realizar comparaciones se debe estar modificando constantemente el JSON de configuración, situación impráctica si se requieren automatizar las pruebas.
 
 * La información que retorna sobre las comparativas no se puede manipular, ya que lo que retorna es un reporte visual, cosa que imposibilitará una análisis automatizado o el guardado de los datos en una base de datos.
 
+* Los escenarios pueden ser complejos de configurar para una persona sin conocimiento de pruebas o programación.

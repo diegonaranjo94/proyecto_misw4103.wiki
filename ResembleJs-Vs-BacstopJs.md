@@ -2,7 +2,7 @@
 
 ## Pros:
 
-* Es muy fácil de implementar, solo se requieren las rutas de las imagenes a comparar y la ruta de la ubicación de la imagen generada por 
+* Es muy fácil de implementar, solo se requieren las rutas de las imágenes a comparar y la ruta de la ubicación de la imagen generada por 
   la comparación.
 
 * Es gratis y open source. 
@@ -13,7 +13,7 @@
 
 * La base en JavaScript permite su integración sin problemas con otros frameworks, bibliotecas y herramientas de desarrollo web, facilitando su uso en distintos entornos y proyectos. Permitiendo que se pueda utilizar tanto en entornos de servidor como en navegadores web.
 
-* Al realizar el análisis, retorna un array de información y una imagen, cosa que permite realizar reportes de forma personalzada 
+* Al realizar el análisis, retorna un array de información y una imagen, cosa que permite realizar reportes de forma personalizada 
 
 ## Contras:
 
@@ -27,7 +27,7 @@
 
 * Fácil implementación, posee un CLI que realiza toda la configuración necesaria del entorno. 
 
-* Genera automaticamente un reporte visual e interactivo.
+* Genera automáticamente un reporte visual e interactivo.
 
 * Permite simular acciones del usuario.
 

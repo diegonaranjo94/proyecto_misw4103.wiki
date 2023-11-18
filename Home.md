@@ -4,7 +4,7 @@
 - [Funcionalidades y escenarios a probar](Funcionalidades-y-escenarios-a-probar)
 - [Pros y contras herramientas](Pros-y-contras-herramientas)
 
-### Semana 5
+### Semana 6
 - [Pros y contras herramientas](Pros-y-contras-herramientas_semana_6)
 
 

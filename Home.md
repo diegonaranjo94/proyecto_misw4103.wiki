@@ -5,6 +5,6 @@
 - [Pros y contras herramientas](Pros-y-contras-herramientas)
 
 ### Semana 6
-- [Pros y contras herramientas](Pros-y-contras-herramientas_semana_6)
+- [ResembleJs Vs BacstopJs](ResembleJs-Vs-BacstopJs)
 
 

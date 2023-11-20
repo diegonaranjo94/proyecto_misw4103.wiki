@@ -7,5 +7,5 @@
 ### Semana 6
 - [Funcionalidades testeadas](Funcionalidades-semana-6)
 - [ResembleJs Vs BacstopJs](ResembleJs-Vs-BacstopJs)
-- [Video informativo semana 6](video-semana-6)
+- [Video informativo semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/js_calderonb12_uniandes_edu_co/EQdcuyo98edKpQinf8xmQ_gBiqrKYDDnNaCk6jy-vOMk5g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=VKDnSC)
 

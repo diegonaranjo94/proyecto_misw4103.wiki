@@ -84,3 +84,7 @@ When("I enter invalid string values to email input", () => {
   });
 });
 ```
+
+### Notas
+
+- Es necesario mencionar que en los escenarios de **cypress-cucumber-scenarios**, se utilizó la siguiente librería, para poder usar cucumber junto con cypres: [badeball/cypress-cucumber-preprocessor](https://github.com/badeball/cypress-cucumber-preprocessor).

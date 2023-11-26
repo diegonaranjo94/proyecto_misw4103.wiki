@@ -73,13 +73,30 @@ El uso de generación de datos dinámicos mediante herramientas como Faker ha pe
 Faker se implemento en los test de cypress de la siguiente manera:
 
 ```js
-When("I enter invalid string values to email input", () => {
+When("I enter fake email", () => {
   cy.get("form").within(() => {
-    ln.setPassword(locators.password_input, faker.lorem.paragraph());
+    ln.setUserName(locators.email_input, faker.internet.exampleEmail());
     cy.wait(2000);
   });
 });
 ```
+
+#### 3. Escenario Aleatorio
+Durante el proceso de pruebas, se empleó la herramienta Faker para la generación de datos dinámicos y no válidos. Faker proporcionó una solución efectiva para crear valores aleatorios que se utilizaron en la simulación de casos de prueba específicos, en este caso, la introducción de datos inválidos en campos como el correo electrónico y contraseñas.
+
+Un ejemplo de faker para la generación de datos aleatorios:
+```js
+When("I enter invalid number values to email input", () => {
+  cy.get("form").within(() => {
+    ln.setUserName(
+      locators.email_input,
+      faker.random.numeric(42, { allowLeadingZeros: true })
+    );
+    cy.wait(2000);
+  });
+});
+```
+
 
 ### Notas
 

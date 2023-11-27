@@ -68,7 +68,7 @@ Examples:
 
 
 #### Escenario Pseudo Aleatorio
-El uso de generación de datos dinámicos mediante herramientas como Faker ha permitido la creación de casos de prueba con valores aleatorios para emails y contraseñas. Esta estrategia simula situaciones de entrada de datos no válidos, proporcionando un enfoque más amplio para evaluar la resistencia y la capacidad de manejo de la aplicación.
+El uso de generación de datos pseudo aleatorios dinámicos mediante herramientas como Faker ha permitido la creación de casos de prueba con valores para emails y contraseñas. Esta estrategia simula situaciones de entrada de datos no válidos, proporcionando un enfoque más amplio para evaluar la resistencia y la capacidad de manejo de la aplicación.
 
 Faker se implemento en los test de cypress de la siguiente manera:
 

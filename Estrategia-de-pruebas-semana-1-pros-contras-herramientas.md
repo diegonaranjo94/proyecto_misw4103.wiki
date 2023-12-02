@@ -1,6 +1,6 @@
-### Uso de @badeball/cypress-cucumber-preprocessor para Pruebas Semana 1
+### Uso de `@badeball/cypress-cucumber-preprocessor` para Pruebas Semana 1
 
-Estamos utilizando la librería `@badeball/cypress-cucumber-preprocessor` para la implementación de pruebas durante la semana 1 del proyecto. Esta librería integra Cypress, un poderoso framework de pruebas web, con Cucumber, permitiéndonos escribir casos de prueba utilizando el lenguaje Gherkin.
+Estamos utilizando la librería [@badeball/cypress-cucumber-preprocessor](https://github.com/badeball/cypress-cucumber-preprocessor)  para la implementación de pruebas durante la semana 1 del proyecto. Esta librería integra Cypress, un poderoso framework de pruebas web, con Cucumber, permitiéndonos escribir casos de prueba utilizando el lenguaje Gherkin.
 
 ### Ventajas:
   - Gherkin permite escribir pruebas en un lenguaje cercano al natural, facilitando la comprensión para no programadores.

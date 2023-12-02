@@ -13,4 +13,8 @@
 - [Descripción de estrategias usadas](descripcion-de-estrategias-semana-7)
 
 ### Semana 8
-- [Herramientas usadas en la semana 1 de la estrategia de pruebas (Pros y contras)](Semana-1-estrategia-de-pruebas)
+- Estrategia de pruebas:
+ - Semana 1:
+   - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-semana-1-pros-contras-herramientas)
+
+

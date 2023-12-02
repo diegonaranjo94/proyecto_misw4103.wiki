@@ -18,7 +18,7 @@
 - [Documento de la estrategia](https://www.notion.so/Estrategia-de-Pruebas-Semana-VIII-a4fd0617970b46f99be6ffd985315e90)
 
 - Semana 1
-  - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-semana-1-pros-contras-herramientas)
+  - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-‐-Semana-1-‐-Pros-y-contras-de-las-herramientas-usadas)
 
 
 

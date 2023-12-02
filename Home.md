@@ -14,8 +14,11 @@
 
 ### Semana 8
 **Estrategia de pruebas**
+- [Pruebas exploratoria](https://uniandes-my.sharepoint.com/:x:/g/personal/js_calderonb12_uniandes_edu_co/EU77T6nrUF5Ps7NJnc0sS1oBDW3A4nmZeyLdDIldwtDeyQ?e=sgEpOJ)
+- [Documento de la estrategia](https://www.notion.so/Estrategia-de-Pruebas-Semana-VIII-a4fd0617970b46f99be6ffd985315e90)
+
 - Semana 1
-  - [Documento de la estrategia](https://www.notion.so/Estrategia-de-Pruebas-Semana-VIII-a4fd0617970b46f99be6ffd985315e90)
   - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-semana-1-pros-contras-herramientas)
+
 
 

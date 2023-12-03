@@ -18,7 +18,7 @@
 - [Documento de la estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_calderonb12_uniandes_edu_co/EXNDAayMvz1BkrWovswpJlUB3X7JPUgRSRZAO_Dbrp6f4Q?e=WYbC47)
 - [Excel de la estrategia de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/js_calderonb12_uniandes_edu_co/EQi6oQ3LFGJMoPJER2dUpPEBK3dnqZlDPJVY5yWlrZVHJg?e=rrSI3C)
 
-- Semana 1
+** Semana 1 **
   - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-‐-Semana-1-‐-Pros-y-contras-de-las-herramientas-usadas)
 
 

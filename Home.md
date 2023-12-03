@@ -14,9 +14,9 @@
 
 ### Semana 8
 **Estrategia de pruebas**
-- [Pruebas exploratoria](https://uniandes-my.sharepoint.com/:x:/g/personal/js_calderonb12_uniandes_edu_co/EU77T6nrUF5Ps7NJnc0sS1oBDW3A4nmZeyLdDIldwtDeyQ?e=sgEpOJ)
 - [Documento de la estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/js_calderonb12_uniandes_edu_co/EXNDAayMvz1BkrWovswpJlUB3X7JPUgRSRZAO_Dbrp6f4Q?e=WYbC47)
 - [Excel de la estrategia de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/js_calderonb12_uniandes_edu_co/EQi6oQ3LFGJMoPJER2dUpPEBK3dnqZlDPJVY5yWlrZVHJg?e=rrSI3C)
+- [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/js_calderonb12_uniandes_edu_co/EU77T6nrUF5Ps7NJnc0sS1oBDW3A4nmZeyLdDIldwtDeyQ?e=sgEpOJ)
 
 **Semana 1**
   - [Pros y contras de las herramientas usadas](Estrategia-de-pruebas-‐-Semana-1-‐-Pros-y-contras-de-las-herramientas-usadas)
